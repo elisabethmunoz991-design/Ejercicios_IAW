@@ -24,4 +24,4 @@
     <label for="precio">Precio (€):</label>
     <input type="number" name="precio" id="precio" min="0" step="0.01" value="<?= e($libro['precio']) ?>">
     <button class="btn btn--ancho" type="submit"><?= e($textoBoton)?></button>
-</form> ?></button>
+</form> 
